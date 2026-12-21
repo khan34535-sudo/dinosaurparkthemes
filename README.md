@@ -1,6 +1,6 @@
-# Jurassic Park Themes 🦖🎶
+# Dinosaur Park Themes 🦖🎶
 
-**Jurassic Park Themes** is an interactive, browser-based audio experience designed to evoke nostalgia and explore thematic immersion through sound. Built as a sleek, localized audio player, this project showcases clean front-end execution, micro-interaction triggers, and responsive UI layout.
+**Dinosaur Park Themes** is an interactive, browser-based audio experience designed to evoke nostalgia and explore thematic immersion through sound. Built as a sleek, localized audio player, this project showcases clean front-end execution, micro-interaction triggers, and responsive UI layout.
 
 ---
 
